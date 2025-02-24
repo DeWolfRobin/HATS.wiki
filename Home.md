@@ -12,7 +12,7 @@ H.A.T.S. (**Hub for Amazing TF2 Stuff**) is a community-driven initiative to cat
 - **Access Resources**: Utilize shared guides, tools, and best practices to improve your development process.
 
 ## 🏆 Featured Projects
-A collection of the most innovative and promising projects will be highlighted here! Want to see your project featured? Keep us updated in the [Discord](https://discord.gg/NJmFESwyt6) or GitHub discussions!
+A collection of the most innovative and promising projects will be highlighted here! Want to see your project featured? Keep us updated in the [Discord](https://discord.gg/NJmFESwyt6)!
 
 ## 🛠 How to Add Your Project
 Want to list your project here? Follow these steps:
@@ -38,7 +38,6 @@ Want to list your project here? Follow these steps:
 ```
 
 ## 🔥 Get Involved
-- **Join the discussion:** Check out the [GitHub Discussions](https://github.com/HATS/discussions) to brainstorm, ask for help, and share ideas.
 - **Join the Discord:** Meet fellow developers, share updates, and collaborate in real time. [Join here](https://discord.gg/NJmFESwyt6).
 - **Contribute to the Wiki:** Help document projects, provide tutorials, and improve the community knowledge base!
 - **Test & Feedback:** If you're not a developer but want to contribute, testing and providing feedback on projects is extremely valuable.
